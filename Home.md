@@ -41,7 +41,7 @@ function getOffsetBonus($orderDetail, $ecoupon) {
 					$total_offset += $ori_price - $final_price;
                 }
 
-				// 折扣後除以商品的餘數
+				// 折扣後除以商品數量的餘數
                 $remainder = $final_price % intval($orderDetail[$index]['orderDfQty']);
 
 				// 回寫 商品金額
